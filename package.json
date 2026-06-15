@@ -1,0 +1,30 @@
+{
+  "name": "ecommerce-eurostar",
+  "version": "1.0.0",
+  "description": "E-commerce REST API with JWT authentication and checkout",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/momoniio/ecommerce-eurostar.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/momoniio/ecommerce-eurostar/issues"
+  },
+  "homepage": "https://github.com/momoniio/ecommerce-eurostar#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
